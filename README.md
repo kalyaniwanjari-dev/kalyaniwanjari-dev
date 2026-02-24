@@ -50,6 +50,6 @@ I specialize in REST API development, database integration, and writing clean, m
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=kalyaniwanjari-dev&show_icons=true&theme=default)
+![Kalyani's GitHub stats](https://github-readme-stats.vercel.app/api?username=kalyaniwanjari-dev&show_icons=true&theme=default)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kalyaniwanjari-dev&layout=compact&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalyaniwanjari-dev&layout=compact&theme=default)
