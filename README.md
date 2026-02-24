@@ -49,7 +49,40 @@ I specialize in REST API development, database integration, and writing clean, m
 ---
 
 ## 📊 GitHub Stats
+- 💻 Backend focused repositories
+- 🌱 Active learner
+- 🚀 Regular commits & project updates
+  ---
 
-![Kalyani's GitHub stats](https://github-readme-stats.vercel.app/api?username=kalyaniwanjari-dev&show_icons=true&theme=default)
+## 🚀 Featured Projects
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalyaniwanjari-dev&layout=compact&theme=default)
+### 📊 Employee Performance Analytics Dashboard (Pulse Track)
+**Insight People Analytics Ltd., UK (Jan 2024 – Present)**  
+
+Pulse Track is a web-based internal HR analytics tool designed to help managers monitor employee performance across KPIs like attendance, task completion, peer feedback, and goal tracking.
+
+**Key Contributions:**
+- Built backend modules using Django
+- Data analysis using Pandas
+- Generated visual reports using Matplotlib
+- Designed responsive UI with Bootstrap
+- Implemented performance tracking dashboards
+
+**Tech Stack:** Python, Django, Pandas, Matplotlib, Bootstrap, SQLite  
+
+
+---
+
+### 🛒 RetailEase – Scalable E-Commerce Platform
+**FairCart Retail Ltd., UK (Jan 2023 – Dec 2023)**  
+
+RetailEase is a scalable and secure end-to-end e-commerce web application with product management, real-time order tracking, and admin dashboard.
+
+**Key Contributions:**
+- Developed REST APIs using Django
+- Implemented authentication & role-based access
+- Integrated MySQL database
+- Built responsive frontend with HTML, CSS & Bootstrap
+- Optimized backend performance for scalability
+
+**Tech Stack:** Python, Django, REST APIs, MySQL, HTML5, CSS3, JavaScript
